@@ -39,7 +39,7 @@
 
 🔭 I’m currently working on <a href="https://modastitch.com">ModaStitch</a> <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"><br><br>
 
-🌱 I’m currently learning <b>VPS Hosting & Docker</b><br><br>
+🌱 I’m currently learning <b>AWS</b><br><br>
 
 👯 I’m looking to collaborate on <a href="https://github.com/vivekgotstack/ChatSaver">ChatSaver</a><br><br>
 
